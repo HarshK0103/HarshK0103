@@ -9,7 +9,7 @@
 
 - 💼 Actively preparing for roles in **Data Scientist**, **ML Engineer**, and **AI Engineer** domains
 
-- 📫 Reach me at : **hkarekar0103@gmail.com**
+- 📫 Reach me at : **harshkarekar.01@gmail.com**
 
 - 📄 Here's My Resume: [Resume](https://drive.google.com/file/d/1ljO9fPBOe5HpPHT0KDTZ1UQsMjrRsU-0/view?usp=sharing) 
 
