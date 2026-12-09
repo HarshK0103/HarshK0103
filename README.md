@@ -11,7 +11,7 @@
 
 - 📫 Reach me at : **harshkarekar.01@gmail.com**
 
-- 📄 Here's My Resume: [Resume](https://drive.google.com/file/d/1ljO9fPBOe5HpPHT0KDTZ1UQsMjrRsU-0/view?usp=sharing) 
+- 📄 Here's My Resume: [Resume](https://drive.google.com/file/d/1D1fdSXP3uYdQZlbOO4bY-wAvjtGoIA1w/view?usp=drivesdk)
 
 
 ---
